@@ -114,3 +114,12 @@ python3 scripts/package-source.py
 * 姿勢・視点・相手との関係、生成先別の英語表現。[ポーズ・構図プロンプト工房](https://github.com/nyuriwossan/pose-composition-workshop/blob/5cd105333444d0a85d59d23dcf815d5c3d992f44/model-output.js)
 * 背景・光・簡易背景の分離と視点指定の優先順位。[背景プロンプト工房](https://github.com/nyuriwossan/background-prompt-workshop/blob/14257664e79bf8082044ffc0efaf43da09beafa6/app/lib/generator.ts)
 
+## 利用条件
+
+- 個人・商用を問わず無料で利用できます。
+- 通常の操作で得たプロンプト・文章等の出力物は、自由に編集・加工・公開・配布・再配布・販売・商用利用できます。出力物をもとに制作した作品も公開・販売できます。
+- 利用報告・許可申請・クレジット表記は不要です。
+- ツールの紹介・公式URLの共有は自由です。
+- ツール本体の無断改変・転載・再配布・販売・有料提供、ソースコードの無断転用、内蔵辞書やデータベースの一括抽出・無断転載・転用、内蔵画像・デザイン素材等の無断転用は禁止します。
+
+既存の許諾や第三者の権利・ライセンスについては、それぞれの条件に従ってください。詳細は [LICENSE](./LICENSE) を参照してください。
